@@ -1,0 +1,6 @@
+streamlit>=1.69
+pypdf
+chromadb==1.5.9
+tokenizers==0.22.2
+ollama
+requests

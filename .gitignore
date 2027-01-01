@@ -1,0 +1,10 @@
+# Private files. They must never go online.
+.streamlit/secrets.toml
+my-key.txt
+AQ.*
+progress.json
+*.pdf
+
+# Big or temporary files
+voice-model/
+__pycache__/
