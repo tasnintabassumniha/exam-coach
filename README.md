@@ -1,4 +1,5 @@
 # 🎓 Exam Coach
+**Try it here: https://my-exam-coach.streamlit.app**
 
 Upload your lecture PDF, explain a topic in your own words, and see what you really know.
 
